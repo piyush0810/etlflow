@@ -1,0 +1,4 @@
+sqlalchemy>=2.0
+kafka-python>=2.0
+mongomock>=4.1
+pytest>=8.0
